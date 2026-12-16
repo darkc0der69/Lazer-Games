@@ -1,0 +1,25 @@
+{
+  "name": "LAZER Games",
+  "short_name": "Games",
+  "description": "100 lightweight browser games \u2014 arcade, board and two-player, logic, word, cards and toys. No downloads, no accounts, no tracking; scores stay on your device.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#050807",
+  "theme_color": "#050807",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

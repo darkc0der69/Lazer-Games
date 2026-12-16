@@ -1,0 +1,27 @@
+{
+  "name": "lazer-games",
+  "version": "1.73.0",
+  "description": "100 lightweight browser games \u2014 arcade, board and two-player, logic, word, cards and toys. No downloads, no accounts, no tracking; scores stay on your device.",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node smoke-test.mjs"
+  },
+  "homepage": "https://www.vorhand.co.uk/games",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darkc0der69/lazer-games.git"
+  },
+  "keywords": [
+    "browser-games",
+    "javascript-games",
+    "html5-games",
+    "offline-first",
+    "pwa",
+    "two-player",
+    "arcade",
+    "puzzle-games",
+    "no-tracking"
+  ]
+}
